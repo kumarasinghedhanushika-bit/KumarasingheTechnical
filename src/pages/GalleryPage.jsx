@@ -12,7 +12,7 @@ export default function GalleryPage() {
       <div className="bg-navy-900 py-14 text-white">
         <div className="container-x">
           <h1 className="text-4xl font-extrabold !text-white">Our work gallery</h1>
-          <p className="mt-2 text-slate-300">A look at some of the jobs we have completed. Tap a photo to enlarge it.</p>
+          <p className="mt-2 text-slate-300">A look at some of the jobs we have completed. Scroll inside each card or tap a photo to enlarge it.</p>
         </div>
       </div>
 
