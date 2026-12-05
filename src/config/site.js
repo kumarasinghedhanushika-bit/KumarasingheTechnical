@@ -7,6 +7,7 @@ export const SITE = {
   whatsappNumber: "94771544166",
   phoneDisplay: "+94 77 154 4166",
   email: "dileekaravishan@gmail.com",
+  facebookUrl: "https://www.facebook.com/share/1CTuLdMakP/?mibextid=wwXIfr",
   address: "No. 140/e, ussgodallawatta panapitiya waskaduwa, kalutara,Sri Lanka",
 
   // Business hours
